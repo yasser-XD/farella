@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #0c0c0d;
+  --color-luxury-dark: #121214;
+  --color-luxury-grey: #1a1a1d;
+  --color-luxury-gold: #c5a880;
+  --color-luxury-gold-hover: #b3966e;
+  --color-luxury-gold-light: #e5d3be;
+  --color-luxury-text: #f3f4f6;
+  --color-luxury-muted: #9ca3af;
+  
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+:root {
+  --background: #0c0c0d;
+  --foreground: #f3f4f6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0c0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a1d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Animations for luxury feel */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.glassmorphism {
+  background: rgba(26, 26, 29, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(197, 168, 128, 0.1);
+}
+
+.luxury-border {
+  border-color: rgba(197, 168, 128, 0.15);
+}
